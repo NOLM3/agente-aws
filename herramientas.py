@@ -24,5 +24,6 @@ def calcular_costo():
     return {"por_hora": round(por_hora, 2), "por_mes": round(por_mes, 2)}
 
 
-print(listar_encendidos())
-print(calcular_costo())
+if __name__ == "__main__":
+    print(listar_encendidos())
+    print(calcular_costo())
