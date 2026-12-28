@@ -3,5 +3,6 @@
   {"nombre": "servidor-pruebas", "tipo": "servidor", "estado": "encendido", "precio_hora": 0.05},
   {"nombre": "servidor-viejo", "tipo": "servidor", "estado": "apagado", "precio_hora": 0.20},
   {"nombre": "base-clientes", "tipo": "base de datos", "estado": "encendido", "precio_hora": 0.15},
-  {"nombre": "base-respaldo", "tipo": "base de datos", "estado": "apagado", "precio_hora": 0.08}
+  {"nombre": "base-respaldo", "tipo": "base de datos", "estado": "apagado", "precio_hora": 0.08},
+  {"nombre": "servidor-juegos", "tipo": "servidor", "estado": "encendido", "precio_hora": 0.30}
 ]
