@@ -2,7 +2,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-from herramientas import listar_encendidos, calcular_costo
+from herramientas import listar_encendidos, listar_apagados, calcular_costo
 
 load_dotenv()
 cliente = genai.Client()
@@ -15,6 +15,10 @@ herramientas = types.Tool(function_declarations=[
         "description": "Devuelve los servidores y bases de datos que están encendidos.",
     },
     {
+        "name": "listar_apagados",
+        "description": "Devuelve los servidores y bases de datos que están apagados.",
+    },
+    {
         "name": "calcular_costo",
         "description": "Devuelve cuánto cuestan los recursos encendidos, por hora y por mes, en dólares.",
     },
@@ -23,6 +27,7 @@ config = types.GenerateContentConfig(tools=[herramientas])
 
 funciones = {
     "listar_encendidos": listar_encendidos,
+    "listar_apagados": listar_apagados,
     "calcular_costo": calcular_costo,
 }
 

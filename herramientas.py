@@ -16,6 +16,14 @@ def listar_encendidos():
     return encendidos
 
 
+def listar_apagados():
+    apagados = []
+    for recurso in cargar_recursos():
+        if recurso["estado"] == "apagado":
+            apagados.append(recurso)
+    return apagados
+
+
 def calcular_costo():
     por_hora = 0
     for recurso in listar_encendidos():
