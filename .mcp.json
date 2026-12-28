@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sqlite": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--with",
+        "mcp<2",
+        "mcp-sqlite",
+        "ejercicio-mcp/recursos.db"
+      ],
+      "env": {}
+    }
+  }
+}
